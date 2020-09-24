@@ -1,0 +1,14 @@
+,type_of_tree,species,value
+0,ParkTree,alder,1
+1,ParkTree,ash,1
+2,ParkTree,elm,1
+3,ParkTree,hawthorn,1
+4,ParkTree,hazel,1
+5,ParkTree,oak,1
+6,ParkTree,yew,1
+7,StreetTree,alder,1
+8,StreetTree,ash,1
+9,StreetTree,elm,1
+10,StreetTree,hawthorn,1
+11,StreetTree,hazel,1
+12,StreetTree,oak,1
