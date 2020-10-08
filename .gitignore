@@ -1,6 +1,9 @@
 # Don't upload student details
 *.xlsx
 Raw Student Details/
+week_3/data/V-Dem-CY-Full+Others-v10.csv
+# Ignore full vdem file
+
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
